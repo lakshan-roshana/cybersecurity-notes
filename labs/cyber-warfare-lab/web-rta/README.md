@@ -94,4 +94,3 @@ Investigated the authorization flow, client identification and requested scopes.
 
 Studied OTP validation, HTTP request methods, session handling and authentication responses.
 
-
